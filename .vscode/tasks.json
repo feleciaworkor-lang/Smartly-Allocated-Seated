@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PHP: Syntax Check",
+      "type": "shell",
+      "command": "C:\\xampp\\php\\php.exe",
+      "args": ["${workspaceFolder}\\SyntaxCheck.php"],
+      "problemMatcher": [],
+      "group": "build"
+    }
+  ]
+}

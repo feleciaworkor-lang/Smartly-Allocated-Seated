@@ -9,7 +9,7 @@ final class ManagementController
 {
     public function index(string $module): void
     {
-        Session::requireRole(['System Administrator','Examination Officer','Dean','ICT Support Officer']);
+        Session::requireRole(['System Administrator','Examination Officer','Dean']);
         $db = Database::connection();
 
         $definitions = [
@@ -49,7 +49,7 @@ final class ManagementController
 
     public function create(string $module): void
     {
-        Session::requireRole(['System Administrator','Examination Officer','ICT Support Officer']);
+        Session::requireRole(['System Administrator','Examination Officer']);
         if (!Session::verifyCsrf((string) ($_POST['csrf_token'] ?? ''))) {
             http_response_code(419);
             echo 'Session expired';

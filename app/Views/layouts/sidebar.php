@@ -42,6 +42,27 @@ if ($role === 'Student') {
         ['label' => 'Examination schedules', 'path' => '/examinations'],
         ['label' => 'Reports', 'path' => '/reports'],
     ];
+} elseif ($role === 'Examination Officer') {
+    $links = [
+        ['label' => 'Dashboard', 'path' => '/dashboard'],
+        ['label' => 'Examination periods', 'path' => '/examinations'],
+        ['label' => 'Import schedules', 'path' => '/examinations/import'],
+        ['label' => 'Student registrations', 'path' => '/management/students'],
+        ['label' => 'Hall management', 'path' => '/management/halls'],
+        ['label' => 'Seat allocation', 'path' => '/examinations'],
+        ['label' => 'Invigilator allocation', 'path' => '/examinations'],
+        ['label' => 'Attendance', 'path' => '/attendance'],
+        ['label' => 'Incidents', 'path' => '/incidents'],
+        ['label' => 'Reports', 'path' => '/reports'],
+        ['label' => 'Inbox', 'path' => '/inbox'],
+    ];
+} elseif ($role === 'ICT Support Officer') {
+    $links = [
+        ['label' => 'Dashboard', 'path' => '/dashboard'],
+        ['label' => 'Inbox', 'path' => '/inbox'],
+        ['label' => 'System settings', 'path' => '/settings'],
+        ['label' => 'Backup and recovery', 'path' => '/backups'],
+    ];
 } else {
     $links = [
         ['label' => 'Dashboard', 'path' => '/dashboard'],

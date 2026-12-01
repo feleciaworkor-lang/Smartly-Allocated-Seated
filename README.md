@@ -70,6 +70,20 @@ C:\xampp\php\php.exe -S 127.0.0.1:8090 -t public
 
 Change the seeded credentials before production deployment.
 
+## Demo role accounts
+
+Run `C:\xampp\php\php.exe RoleTestSeed.php` to create local role test accounts. The password for every demo role account is `Portal@2026`, except the administrator which uses `Admin@2026`.
+
+| Role | Email |
+|---|---|
+| System Administrator | `admin@unilak.ac.rw` |
+| Examination Officer | `officer@unilak.ac.rw` |
+| Dean / Head of Department | `dean@unilak.ac.rw` |
+| Lecturer / Staff | `lecturer@unilak.ac.rw` |
+| Invigilator | `invigilator@unilak.ac.rw` |
+| Student | `student@unilak.ac.rw` |
+| ICT Support Officer | `ict@unilak.ac.rw` |
+
 ## Database configuration
 
 The defaults in `config/database.php` use the local XAMPP MySQL account:

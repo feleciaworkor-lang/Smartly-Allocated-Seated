@@ -10,27 +10,7 @@
 </head>
 <body>
   <div class="dashboard-shell">
-    <aside class="sidebar">
-      <div class="sidebar-brand"><span>UN</span><div><strong>UNILAK</strong><small>Examination Office</small></div></div>
-      <nav aria-label="Primary navigation">
-        <a class="active" href="<?= $GLOBALS['config']['base_url'] ?>/dashboard">Dashboard</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Examination periods</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations/import">Import schedules</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Examination schedules</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/management/students">Student registrations</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/management/staff">Staff management</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/management/halls">Hall allocation</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Seat allocation</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Invigilator allocation</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/attendance">Attendance and incidents</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/reports">Reports</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/management/users">User management</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/inbox">Inbox</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/settings">System settings</a>
-        <a href="<?= $GLOBALS['config']['base_url'] ?>/backups">Backup and recovery</a>
-      </nav>
-      <a class="logout-link" href="<?= $GLOBALS['config']['base_url'] ?>/logout">Sign out</a>
-    </aside>
+    <?php require dirname(__DIR__) . '/layouts/sidebar.php'; ?>
     <main class="main-area">
       <header class="topbar">
         <button class="menu-button" type="button" aria-label="Toggle navigation">Menu</button>

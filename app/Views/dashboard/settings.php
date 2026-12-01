@@ -7,7 +7,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="<?= $GLOBALS['config']['asset_url'] ?>/assets/css/app.css" rel="stylesheet">
 </head>
-<body>
+<body><div class="dashboard-shell"><?php require dirname(__DIR__) . '/layouts/sidebar.php'; ?><main class="main-area"><header class="topbar"><button class="menu-button" type="button" aria-label="Toggle navigation">Menu</button><strong>Smartly Allocated Seat</strong></header>
 <main class="container py-4">
   <div class="d-flex justify-content-between align-items-start mb-3">
     <div><p class="eyebrow navy">CONFIGURATION</p><h1><?= htmlspecialchars($title) ?></h1></div>
@@ -28,7 +28,7 @@
       </table>
     </div>
   </div>
-</main>
+</main></main></div>
 <script src="<?= $GLOBALS['config']['asset_url'] ?>/assets/js/app.js"></script>
 </body>
 </html>

@@ -29,5 +29,6 @@
     </div>
   </div>
 </main>
+<script src="<?= $GLOBALS['config']['asset_url'] ?>/assets/js/app.js"></script>
 </body>
 </html>

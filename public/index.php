@@ -68,6 +68,9 @@ try {
         case '/examinations/create':
             (new ExaminationController())->create();
             break;
+        case '/examinations/import':
+            (new ExaminationController())->import();
+            break;
         case '/student/examinations':
             (new PortalController())->student();
             break;
@@ -86,6 +89,33 @@ try {
         case '/settings':
             (new DashboardController())->settings();
             break;
+        case '/inbox':
+            (new DashboardController())->inbox();
+            break;
+        case '/backups':
+            (new DashboardController())->backups();
+            break;
+        case '/backups/create':
+            (new DashboardController())->backupCreate();
+            break;
+        case '/settings/save':
+            (new DashboardController())->settingsSave();
+            break;
+        case '/student/seat-slip':
+            (new PortalController())->seatSlip();
+            break;
+        case '/seat-verification':
+            (new PortalController())->verifySeat();
+            break;
+        case '/lecturer/duties':
+            (new PortalController())->lecturer();
+            break;
+        case '/lecturer/availability':
+            (new PortalController())->availability();
+            break;
+        case '/dean/review':
+            (new PortalController())->dean();
+            break;
         default:
             if (preg_match('#^/management/([a-z]+)$#', $route, $matches)) {
                 (new ManagementController())->index($matches[1]);
@@ -95,6 +125,14 @@ try {
                 (new ExaminationController())->allocate((int) $matches[1]);
             } elseif (preg_match('#^/examinations/(\d+)/publish$#', $route, $matches)) {
                 (new ExaminationController())->publish((int) $matches[1]);
+            } elseif (preg_match('#^/examinations/(\d+)/approval$#', $route, $matches)) {
+                (new ExaminationController())->approval((int) $matches[1]);
+            } elseif (preg_match('#^/examinations/(\d+)/decision$#', $route, $matches)) {
+                (new ExaminationController())->decideApproval((int) $matches[1]);
+            } elseif (preg_match('#^/examinations/(\d+)/complete$#', $route, $matches)) {
+                (new ExaminationController())->complete((int) $matches[1]);
+            } elseif (preg_match('#^/examinations/(\d+)/override$#', $route, $matches)) {
+                (new ExaminationController())->overrideSeat((int) $matches[1]);
             } elseif (preg_match('#^/attendance/(\d+)$#', $route, $matches)) {
                 (new OperationsController())->attendance((int) $matches[1]);
             } elseif (preg_match('#^/attendance/(\d+)/save$#', $route, $matches)) {

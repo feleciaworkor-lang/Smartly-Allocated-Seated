@@ -15,15 +15,19 @@
       <nav aria-label="Primary navigation">
         <a class="active" href="<?= $GLOBALS['config']['base_url'] ?>/dashboard">Dashboard</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Examination periods</a>
+        <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations/import">Import schedules</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Examination schedules</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/management/students">Student registrations</a>
+        <a href="<?= $GLOBALS['config']['base_url'] ?>/management/staff">Staff management</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/management/halls">Hall allocation</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Seat allocation</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/examinations">Invigilator allocation</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/attendance">Attendance and incidents</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/reports">Reports</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/management/users">User management</a>
+        <a href="<?= $GLOBALS['config']['base_url'] ?>/inbox">Inbox</a>
         <a href="<?= $GLOBALS['config']['base_url'] ?>/settings">System settings</a>
+        <a href="<?= $GLOBALS['config']['base_url'] ?>/backups">Backup and recovery</a>
       </nav>
       <a class="logout-link" href="<?= $GLOBALS['config']['base_url'] ?>/logout">Sign out</a>
     </aside>
@@ -49,7 +53,7 @@
             </div>
           </section>
           <section class="panel"><div class="panel-heading"><div><p class="eyebrow navy">STATUS</p><h2>System readiness</h2></div></div>
-            <div class="readiness"><div><span>Database</span><strong class="status good">Operational</strong></div><div><span>Allocation engine</span><strong class="status warning">Ready for setup</strong></div><div><span>Notifications</span><strong class="status warning">Email pending</strong></div></div>
+            <div class="readiness"><div><span>Database</span><strong class="status good">Operational</strong></div><div><span>Allocation engine</span><strong class="status good">Available</strong></div><div><span>Notifications</span><strong class="status warning">Email pending</strong></div></div>
           </section>
         </div>
       </section>
